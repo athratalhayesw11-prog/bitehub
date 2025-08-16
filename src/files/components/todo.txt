@@ -1,0 +1,116 @@
+BiteHub Website Structure (Single Page)
+1. Navbar (Already done)
+
+Sticky navbar so that "Order Now" button hamesha visible rahe.
+
+Links scroll karein to specific sections (Hero, Menu, About, Contact).
+
+2. Hero Section (Already done)
+
+Big tagline ("Hungry? We Got You!")
+
+Hero image(s) of pizza, burger, drinks — engaging GSAP animations.
+
+2 main CTAs: "Order Now" + "View Deals".
+
+3. Featured Deals / Offers
+
+Highlight limited-time offers or discounts.
+
+Cards showing image + title + price + "Order Now".
+
+Example: "Buy 1 Get 1 Pizza", "Combo Meal under $10".
+
+4. Popular Menu Section
+
+Grid of top-selling items (Pizza, Burgers, Shawarma, Drinks, Desserts).
+
+Each card:
+
+Image
+
+Name
+
+Price
+
+Small description
+
+Add to cart / Order now button.
+
+Filter tabs for "All", "Pizza", "Burger", "Drinks", etc.
+
+5. About Us / Our Story
+
+Short story about BiteHub: Why you’re different (fresh ingredients, fast delivery).
+
+Chef/team photos or kitchen shots.
+
+Friendly tone to connect with customer.
+
+6. How It Works (Order Process)
+
+3-4 simple steps:
+
+Choose Your Meal
+
+Place the Order
+
+We Cook Fresh
+
+Delivered to Your Door
+
+Icons + short text for clarity.
+
+7. Testimonials / Reviews
+
+Carousel or grid of customer feedback.
+
+Star ratings, profile pics.
+
+Builds trust for new visitors.
+
+8. Location & Delivery Area
+
+Embedded Google Map showing restaurant location.
+
+Text about delivery coverage area + free delivery threshold.
+
+9. Gallery / Food Shots
+
+High-resolution, mouth-watering food images.
+
+Lightbox effect to open images in fullscreen.
+
+10. Contact / Order Form
+
+Phone, email, WhatsApp ordering link.
+
+Contact form for catering/bulk orders.
+
+Opening hours clearly displayed.
+
+11. Footer
+
+Quick links (Menu, Deals, Contact).
+
+Social media icons.
+
+Newsletter signup.
+
+Copyright.
+
+💡 Scroll Flow for User
+
+Hungry? → See Hero CTA
+
+Deals tempt them
+
+Menu lets them pick food
+
+Story builds trust
+
+Process removes confusion
+
+Reviews confirm quality
+
+Location & Contact make ordering easy

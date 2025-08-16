@@ -1,0 +1,119 @@
+.first-order-section {
+    width: 95%;
+    position: relative;
+    height: 350px;
+    /* background: linear-gradient(180deg, #000000, #e63900); */
+    background-image: url("../images/FirstOrder-1.png");
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 20px;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    /* margin: 20px; */
+    margin: 20px auto;
+    /* background-color: yellow; */
+}
+
+.confetti-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+
+
+
+.first-order-h2 {
+    background-color: black;
+    padding: 25px 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* margin-bottom: 50px; */
+    border-bottom: 3px solid red;
+
+}
+
+h2 {
+    width: fit-content;
+    color: #fff;
+    font-size: 25px;
+    /* margin-bottom: 100px; */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* .h2-line {
+    width: 170px;
+    height: 2px;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: red;
+} */
+
+/* .first-order-section-imgs .bouncing-ball{
+    width: 150px;
+    position: absolute;
+    left: 150px;
+    z-index: 10;
+} */
+
+
+.first-order-content {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+    /* padding: 20px; */
+    /* max-width: 800px; */
+    /* margin: 0 auto; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background-color: yellow; */
+}
+
+p {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+span {
+    color: #FFEB3B;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.first-order-subtext {
+    font-size: 1rem !important;
+    opacity: 0.9;
+    margin-top: 15px !important;
+}
+
+.first-order-section-order-now {
+    text-decoration: none;
+    padding: 7px 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: 14px;
+    background-color: #ff0006;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.first-order-section-order-now:hover {
+    background-color: #b10003;
+}
